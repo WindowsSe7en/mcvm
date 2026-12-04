@@ -28,9 +28,8 @@ Whether you want to watch **Windows Media Center** together on your server or pl
 
 ### 2. Getting Started (OOBE)
 1. Place `mcvm.jar` into your `mods/` folder (for multiplayer servers, install it on both the server and clients).
-2. Place a computer/screen block in-game and interact with it to launch the **Out-of-Box Experience (OOBE)** setup wizard.
+2. Craft an ordering tablet. Recipe: [ Iron Ingot ] [ Iron Ingot ] [ Iron Ingot ] [ Redstone ] [ Glass Pane ] [ Redstone ] [ Iron Ingot ] [ Iron Ingot ] [ Iron Ingot ] and the oobe will launch.
 3. Follow the on-screen steps to link VirtualBox or VMware, create your new VM (RAM, disk size, and `.iso` image), and power it on.
-4. *(Recommended)* Click **Tools CD** in the top toolbar to mount **VirtualBox Guest Additions** or **VMware Tools** and install them inside your VM for 1:1 cursor alignment and automatic screen resizing.
 
 
 ---
