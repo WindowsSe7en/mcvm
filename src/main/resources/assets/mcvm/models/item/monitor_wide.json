@@ -1,0 +1,9 @@
+{
+  "parent": "mcvm:block/monitor_wide",
+  "display": {
+    "gui": {
+      "rotation": [30, 225, 0],
+      "scale": [0.35, 0.35, 0.35]
+    }
+  }
+}

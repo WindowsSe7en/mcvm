@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "mcvm:block/pc_case" },
+    "facing=east":  { "model": "mcvm:block/pc_case", "y": 90 },
+    "facing=south": { "model": "mcvm:block/pc_case", "y": 180 },
+    "facing=west":  { "model": "mcvm:block/pc_case", "y": 270 }
+  }
+}
